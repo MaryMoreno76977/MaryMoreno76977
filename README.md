@@ -1,16 +1,24 @@
-## Hi there 👋
+# Greetings, I'm MaryMoreno76977 🚀
 
-<!--
-**MaryMoreno76977/MaryMoreno76977** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer. Building cool things on the internet.
 
-Here are some ideas to get you started:
+I'm a frontend engineer. Code is poetry. Writing from Seoul.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 🧪 Exploring CLI design
+- 🔨 Building a notes app
+
+## Off-screen
+
+- Into cats and yoga
+- Will happily debate editor themes
+
+## A few things about me
+
+- 🎯 Interested in CSS and CLI design
+- 🔭 Currently building a notes app
+- 💬 Ask me about performance
+- 🌱 Learning Swedish and Danish
+
+_Thanks for reading — feel free to look around._
